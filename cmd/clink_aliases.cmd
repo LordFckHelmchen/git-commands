@@ -22,8 +22,6 @@ doskey cp=copy $*
 doskey cpd=xcopy /E /I $*
 doskey mv=move $*
 
-doskey oneclaude=cd %OneDrive% & claude
-
 
 REM ############################################################################
 REM ### UTILITY ALIASES
