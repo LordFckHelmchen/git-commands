@@ -1,5 +1,28 @@
 # Changelog
 
+## [5.0.0](https://github.com/LordFckHelmchen/git-commands/compare/v4.0.0...v5.0.0) (2026-12-08)
+
+
+### ⚠ BREAKING CHANGES
+
+* **cmd:** Remove alias to start claude in onedrive folder
+
+### Code Refactoring
+
+* **cmd:** Remove alias to start claude in onedrive folder ([cfa36f6](https://github.com/LordFckHelmchen/git-commands/commit/cfa36f67cead29227bbf455f222fe1e3166b2602))
+
+
+### Build System
+
+* **deps:** Bump j178/prek-action from 3.1.0 to 3.1.1 in the all-actions group ([#52](https://github.com/LordFckHelmchen/git-commands/issues/52)) ([08434b4](https://github.com/LordFckHelmchen/git-commands/commit/08434b4235f0d82dfaa965b08e2a6ca791bc64f1))
+* **deps:** Bump j178/prek-action from 3.1.1 to 3.1.2 in the all-actions group ([#54](https://github.com/LordFckHelmchen/git-commands/issues/54)) ([9e9d08e](https://github.com/LordFckHelmchen/git-commands/commit/9e9d08e17c60388caa40d56ea2687f62126b10bc))
+* **deps:** Bump peter-evans/create-pull-request from 8.1.1 to 8.1.2 in the all-actions group ([#47](https://github.com/LordFckHelmchen/git-commands/issues/47)) ([ac88a9c](https://github.com/LordFckHelmchen/git-commands/commit/ac88a9c40d25b3a994f516810c2f63aa85ee37c7))
+* **deps:** Bump peter-evans/create-pull-request from 8.1.2 to 8.1.3 in the all-actions group ([#50](https://github.com/LordFckHelmchen/git-commands/issues/50)) ([46c08fa](https://github.com/LordFckHelmchen/git-commands/commit/46c08fa4eb0419781757f709f16800f6f8b4d63a))
+* **deps:** Update prek-hooks ([#46](https://github.com/LordFckHelmchen/git-commands/issues/46)) ([6d3bdb0](https://github.com/LordFckHelmchen/git-commands/commit/6d3bdb0bff4776455629484388fbc92966d5cee5))
+* **deps:** Update prek-hooks ([#49](https://github.com/LordFckHelmchen/git-commands/issues/49)) ([d73da65](https://github.com/LordFckHelmchen/git-commands/commit/d73da65f0c18a69b73b23d8cebf952b9313aac7a))
+* **deps:** Update prek-hooks ([#51](https://github.com/LordFckHelmchen/git-commands/issues/51)) ([d3d4bd7](https://github.com/LordFckHelmchen/git-commands/commit/d3d4bd76e9fb4f15d74dfd1d81c225d0d7717826))
+* **deps:** Update prek-hooks ([#53](https://github.com/LordFckHelmchen/git-commands/issues/53)) ([df66ef0](https://github.com/LordFckHelmchen/git-commands/commit/df66ef0c945299c42151d2d1289a2451057034fa))
+
 ## [4.0.0](https://github.com/LordFckHelmchen/git-commands/compare/v3.0.0...v4.0.0) (2026-11-11)
 
 
