@@ -33,7 +33,7 @@ repos:
       - id: ruff-format
 
   - repo: https://github.com/rvben/rumdl-pre-commit
-    rev: ca7d5750ec36fb0d6a651bee7f2b9e8a8f3ae776  # frozen: v0.3.8
+    rev: bbae6c7d03f733058116f922c835a7fd500ce30a  # frozen: v0.3.10
     hooks:
       - id: rumdl
       - id: rumdl-fmt
@@ -50,14 +50,14 @@ repos:
           - --types=build,chore,ci,docs,feat,fix,refactor,revert,test  # Keep in sync with /.github/workflows/validate_pr_title.yml
 
   - repo: https://github.com/koalaman/shellcheck-precommit
-    rev: 99470f5e12208ff0fb17ab81c3c494f7620a1d8d  # frozen: v0.11.0
+    rev: fa7775332effdcc0cc63c567b64307237ac8f875  # frozen: v0.12.0
     hooks:
       - id: shellcheck
         args:
           - --exclude=SC1017 # Carriage return is handled by git & prek
 
   - repo: https://github.com/scop/pre-commit-shfmt
-    rev: 479be5958357ba5ab65ce47172117348516860e9  # frozen: v3.14.1-1
+    rev: f610ff2b04f2e83e576ee003a985cff981e338fe  # frozen: v3.15.0-1
     hooks:
       - id: shfmt
 
