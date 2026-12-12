@@ -25,7 +25,7 @@ repos:
       - id: trailing-whitespace
 
   - repo: https://github.com/astral-sh/ruff-pre-commit
-    rev: 9026c9127e153371d7a78dfcb0c45ae2046a3d10  # frozen: v0.17.6
+    rev: 38633d9dcfcefeec97cfd6ca7d3466f08dd696d4  # frozen: v0.17.7
     hooks:
       - id: ruff-check # Run the linter & fix fixable issues
         args:
@@ -33,7 +33,7 @@ repos:
       - id: ruff-format
 
   - repo: https://github.com/rvben/rumdl-pre-commit
-    rev: bbae6c7d03f733058116f922c835a7fd500ce30a  # frozen: v0.3.10
+    rev: 14c1b1b7aa21245e09a6dc92288a975e2c26071b  # frozen: v0.4.2
     hooks:
       - id: rumdl
       - id: rumdl-fmt
