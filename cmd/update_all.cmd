@@ -22,6 +22,14 @@ exit /b 0
 :updateTools
 where gh >nul 2>&1 && call :run_with_header "GH EXTENSION UPGRADE --ALL" "gh extension upgrade --all"
 where uv >nul 2>&1 && call :run_with_header "UV TOOL UPGRADE --ALL" "uv tool upgrade --all"
+REM npm is npm.cmd: without 'call' control would not return to this script.
+where npm >nul 2>&1 && (
+	echo.
+	echo [NPM UPDATE --GLOBAL]
+	call npm update --global
+	REM 'npm update' skips major versions - list remaining outdated packages to upgrade manually if desired.
+	call npm outdated --global
+)
 exit /b 0
 
 :updateRepos
