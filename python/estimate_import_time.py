@@ -1,5 +1,5 @@
 # /// script
-# requires-python = ">=3.7"
+# requires-python = ">=3.12"
 # dependencies = []
 # ///
 # SPDX-FileCopyrightText: Copyright (c) 2025 LordFckHelmchen
@@ -7,6 +7,7 @@
 
 import argparse
 import importlib
+import math
 import statistics
 import sys
 import time
@@ -102,9 +103,9 @@ def estimate_initial_and_subsequent_import_times(module_name: str, n_runs: int) 
     timings = _ImportTimings(
         module_name=module_name,
         unit_of_measure="ms",
-        initial=[None] * n_runs,
-        subsequent=[None] * n_runs,
-        subsequent_timeit_mean=None,
+        initial=[math.nan] * n_runs,
+        subsequent=[math.nan] * n_runs,
+        subsequent_timeit_mean=math.nan,
     )
 
     # Repeat to reduce noise
