@@ -467,6 +467,12 @@ function updateTools() {
 			__run_with_header "$cmd ${upgrade_commands[$cmd]}"
 		fi
 	done
+
+	if is_command npm; then
+		__run_with_header "npm update --global"
+		# 'npm update' skips major versions - list remaining outdated packages to upgrade manually if desired
+		npm outdated --global || true # don't exit 1 if anything is outdated
+	fi
 }
 
 function updateRepos() {
